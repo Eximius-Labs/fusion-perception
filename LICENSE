@@ -1,0 +1,26 @@
+Fusion Perception — licensing
+
+CODE (this repository): Apache License 2.0
+------------------------------------------
+Copyright 2026 Eximius Labs / Abdul Basit Tonmoy
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. You may obtain a copy of the
+License at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed
+under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, either express or implied. See the License for the
+specific language governing permissions and limitations under the License.
+
+(The full Apache-2.0 text will be included verbatim in this file at publish time.)
+
+MODEL WEIGHTS (distributed separately on Hugging Face): CC-BY-NC-4.0
+-------------------------------------------------------------------
+The trained heads and projector at
+https://huggingface.co/EximiusLabs/fusion-perception-1-preview are released under
+Creative Commons Attribution-NonCommercial 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+The DINOv2 backbone is Apache-2.0 and downloads from its own repository; the driving
+segmentation head is trained on Cityscapes (non-commercial), so the weights are NC overall.
