@@ -68,7 +68,7 @@ answers questions about it in plain language, including temporal reasoning that 
 pip install engram-robomem
 ```
 
-Repo: https://github.com/Eximius-Labs/engram  |  PyPI: https://pypi.org/project/engram-robomem
+Repo: https://github.com/Eximius-Labs/engram  |  PyPI: https://pypi.org/project/engram-robomem  |  Playground: https://www.eximiuslabs.com/playground
 
 ## License
 
