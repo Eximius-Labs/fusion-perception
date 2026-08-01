@@ -58,6 +58,18 @@ backbone stays frozen and only the small heads / projector train):
 - `train/dino_fe2_projector.py` — the projector into the Fusion Embedding 2 shared space
   (image-caption InfoNCE on Flickr30k), with the R-Oxford / text→image evaluation.
 
+## Engram
+
+This project plugs into [Engram](https://github.com/Eximius-Labs/engram), the open cross-modal memory
+layer for physical AI. Engram indexes a robot's video, audio, and motion into one embedding space and
+answers questions about it in plain language, including temporal reasoning that retrieval alone cannot.
+
+```bash
+pip install engram-robomem
+```
+
+Repo: https://github.com/Eximius-Labs/engram  |  PyPI: https://pypi.org/project/engram-robomem
+
 ## License
 
 **Code: Apache-2.0** (see `LICENSE`). **Model weights** (on Hugging Face): **CC-BY-NC-4.0** — the
