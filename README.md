@@ -12,6 +12,11 @@ Weights and the model card: [EximiusLabs/fusion-perception-1-preview](https://hu
 
 ![Fusion Perception architecture](assets/fusion_perception_overview.png)
 
+Five queries against the full evaluation gallery, single-stage cosine search with no reranking.
+The first four are the shipped head working; the last is a query it gets wrong.
+
+![Retrieval against 1,007,323 photographs](assets/fusion_perception_retrieval_demo.gif)
+
 The intended use is re-localization and place matching at scale, the case a semantic search
 embedding handles poorly: same building, different viewpoint, different season, different time
 of day, among a million unrelated photographs.
@@ -267,7 +272,7 @@ caveat above applies to the two-stage rows as well.
 <details>
 <summary>Requirements</summary>
 
-`torch`, `transformers>=4.46`, `pillow`, `numpy`, and `huggingface_hub` if loading by repo id.
+`torch`, `transformers>=4.46`, `safetensors`, `pillow`, `numpy`, and `huggingface_hub` if loading by repo id.
 The DINOv2 backbone downloads from Meta's repository under Apache-2.0. Runs on CPU; float16 on
 CUDA is the precision every reported number was produced at.
 </details>
