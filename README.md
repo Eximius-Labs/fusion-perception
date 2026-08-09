@@ -16,6 +16,10 @@ base_model: facebook/dinov2-large
 
 # fusion-perception-1 (v0.1-preview)
 
+<p align="center">
+<img src="assets/fusion-perception-banner.png" alt="Fusion Perception — place recognition, Eximius Labs" width="100%">
+</p>
+
 A landmark and place retrieval descriptor: a frozen **DINOv2 ViT-L/14** backbone (Apache-2.0)
 with a small trained projection head (3.1M parameters, the only weights in this repository).
 One image in, one 512-d unit vector out. Rank a gallery by cosine similarity.
