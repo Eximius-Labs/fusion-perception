@@ -1,28 +1,14 @@
----
-license: cc-by-nc-4.0
-language:
-  - en
-pipeline_tag: image-feature-extraction
-tags:
-  - image-retrieval
-  - landmark-retrieval
-  - place-recognition
-  - visual-localization
-  - dinov2
-  - frozen-backbone
-  - robotics
-base_model: facebook/dinov2-large
----
-
-# fusion-perception-1 (v0.1-preview)
+# Fusion Perception
 
 <p align="center">
 <img src="assets/fusion-perception-banner.png" alt="Fusion Perception — place recognition, Eximius Labs" width="100%">
 </p>
 
 A landmark and place retrieval descriptor: a frozen **DINOv2 ViT-L/14** backbone (Apache-2.0)
-with a small trained projection head (3.1M parameters, the only weights in this repository).
+with a small trained projection head (3.1M parameters, the only trained weights).
 One image in, one 512-d unit vector out. Rank a gallery by cosine similarity.
+
+Weights and the model card: [EximiusLabs/fusion-perception-1-preview](https://huggingface.co/EximiusLabs/fusion-perception-1-preview) (CC-BY-NC-4.0). This repository holds the code.
 
 ![Fusion Perception architecture](assets/fusion_perception_overview.png)
 
